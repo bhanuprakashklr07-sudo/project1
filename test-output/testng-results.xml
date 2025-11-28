@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="1" total="5" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-28T11:53:28 IST" name="Suite" finished-at="2025-11-28T11:53:41 IST" duration-ms="13598">
+    <groups>
+      <group name="smoke">
+        <method signature="Project1.practiceone()[pri:0, instance:project1.Project1@327514f]" name="practiceone" class="project1.Project1"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2025-11-28T11:53:28 IST" name="Test" finished-at="2025-11-28T11:53:39 IST" duration-ms="11641">
+      <class name="project1.Project1">
+        <test-method is-config="true" signature="begin()[pri:0, instance:project1.Project1@327514f]" started-at="2025-11-28T11:53:28 IST" name="begin" finished-at="2025-11-28T11:53:29 IST" duration-ms="1515" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- begin -->
+        <test-method signature="practiceone()[pri:0, instance:project1.Project1@327514f]" started-at="2025-11-28T11:53:29 IST" name="practiceone" finished-at="2025-11-28T11:53:30 IST" duration-ms="1124" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- practiceone -->
+        <test-method is-config="true" signature="practicethree()[pri:0, instance:project1.Project1@327514f]" started-at="2025-11-28T11:53:30 IST" name="practicethree" finished-at="2025-11-28T11:53:31 IST" duration-ms="346" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- practicethree -->
+        <test-method is-config="true" signature="begin()[pri:0, instance:project1.Project1@327514f]" started-at="2025-11-28T11:53:31 IST" name="begin" finished-at="2025-11-28T11:53:32 IST" duration-ms="863" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- begin -->
+        <test-method signature="test()[pri:0, instance:project1.Project1@327514f]" started-at="2025-11-28T11:53:32 IST" name="test" finished-at="2025-11-28T11:53:37 IST" duration-ms="4975" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test -->
+        <test-method is-config="true" signature="practicethree()[pri:0, instance:project1.Project1@327514f]" started-at="2025-11-28T11:53:37 IST" name="practicethree" finished-at="2025-11-28T11:53:37 IST" duration-ms="366" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- practicethree -->
+        <test-method is-config="true" signature="begin()[pri:0, instance:project1.Project1@327514f]" started-at="2025-11-28T11:53:37 IST" name="begin" finished-at="2025-11-28T11:53:38 IST" duration-ms="874" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- begin -->
+        <test-method signature="practice()[pri:1, instance:project1.Project1@327514f]" started-at="2025-11-28T11:53:38 IST" name="practice" finished-at="2025-11-28T11:53:39 IST" duration-ms="1204" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- practice -->
+        <test-method is-config="true" signature="practicethree()[pri:0, instance:project1.Project1@327514f]" started-at="2025-11-28T11:53:39 IST" name="practicethree" finished-at="2025-11-28T11:53:39 IST" duration-ms="309" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- practicethree -->
+      </class> <!-- project1.Project1 -->
+    </test> <!-- Test -->
+    <test started-at="2025-11-28T11:53:39 IST" name="testtwo" finished-at="2025-11-28T11:53:41 IST" duration-ms="1890">
+      <class name="pack34.TestOne">
+        <test-method is-config="true" signature="three()[pri:0, instance:pack34.TestOne@6c40365c]" started-at="2025-11-28T11:53:39 IST" name="three" finished-at="2025-11-28T11:53:39 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- three -->
+        <test-method is-config="true" signature="one()[pri:0, instance:pack34.TestOne@6c40365c]" started-at="2025-11-28T11:53:39 IST" name="one" finished-at="2025-11-28T11:53:39 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- one -->
+        <test-method is-config="true" signature="methodone()[pri:0, instance:pack34.TestOne@6c40365c]" started-at="2025-11-28T11:53:39 IST" name="methodone" finished-at="2025-11-28T11:53:40 IST" duration-ms="824" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodone -->
+        <test-method signature="methodthree()[pri:0, instance:pack34.TestOne@6c40365c]" started-at="2025-11-28T11:53:40 IST" name="methodthree" finished-at="2025-11-28T11:53:41 IST" duration-ms="828" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- methodthree -->
+        <test-method is-config="true" signature="cofee()[pri:0, instance:pack34.TestOne@6c40365c]" started-at="2025-11-28T11:53:41 IST" name="cofee" finished-at="2025-11-28T11:53:41 IST" duration-ms="232" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cofee -->
+        <test-method is-config="true" signature="two()[pri:0, instance:pack34.TestOne@6c40365c]" started-at="2025-11-28T11:53:41 IST" name="two" finished-at="2025-11-28T11:53:41 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- two -->
+        <test-method is-config="true" signature="four()[pri:0, instance:pack34.TestOne@6c40365c]" started-at="2025-11-28T11:53:41 IST" name="four" finished-at="2025-11-28T11:53:41 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- four -->
+      </class> <!-- pack34.TestOne -->
+      <class name="project1.Project1">
+        <test-method is-config="true" signature="mnb()[pri:0, instance:project1.Project1@327514f]" started-at="2025-11-28T11:53:28 IST" name="mnb" finished-at="2025-11-28T11:53:28 IST" duration-ms="22" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mnb -->
+        <test-method is-config="true" signature="bbb()[pri:0, instance:project1.Project1@327514f]" started-at="2025-11-28T11:53:41 IST" name="bbb" finished-at="2025-11-28T11:53:41 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bbb -->
+      </class> <!-- project1.Project1 -->
+    </test> <!-- testtwo -->
+  </suite> <!-- Suite -->
+</testng-results>
